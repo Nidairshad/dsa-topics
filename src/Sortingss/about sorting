@@ -1,4 +1,11 @@
 sorting : arranging elements in a particular order
+2 types of sorting : 
+comparision based eg bubble sort insertion sort slection sort ,merge,quick sort etc
+non comparision based sorting : radix sort,count sort,bucket sort
+
+:
+
+
 ascending /descending
 
 //BUBBLE SORT:
