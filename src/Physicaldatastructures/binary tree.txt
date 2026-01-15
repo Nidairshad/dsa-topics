@@ -1,0 +1,1 @@
+usually binary trees functions are performed by recursion

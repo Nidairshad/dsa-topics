@@ -1,0 +1,15 @@
+logical data structures : defines how the data is actually organized
+ and stored in computer memory
+
+ there are pimarily two types of lds:
+
+ 1)linked list =each element points to next node
+ and the last node of the list is pointed to null ref
+
+ better for insertion ->o(1)
+ not better for seraching -> O(n)
+
+
+ 2)Arrays= elements are stored in contigiuous blocks - >
+  better for searching eg a[2] or a[3] - >O(1)
+  NOT BETTER FOR insertion ->O(n)

@@ -1,0 +1,8 @@
+sorting : arranging elements in a particular order
+ascending /descending
+
+//BUBBLE SORT:
+(n-1) iterations
+adjacent compare
+
+time complexity = o(n^2)
